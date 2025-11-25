@@ -1,0 +1,5 @@
+{
+  "name": "GreenLog Route Planner",
+  "description": "Um sistema inteligente para planejamento e otimização de rotas de coleta seletiva. Esta aplicação permite gerenciar caminhões, pontos de coleta, definir rotas e agendar itinerários mensais para melhorar a eficiência logística.",
+  "requestFramePermissions": []
+}
